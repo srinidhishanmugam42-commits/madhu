@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    display: grid;
+    grid-template-columns:repeat(3,250px);
+    grid-template-rows: repeat(2, 200px);
+    background-color: rgb(199, 214, 226);
+    justify-content: center;
+    align-content: center;
+   /* place-content: center;*/
+    justify-items: stretch;
+    align-items: stretch;
+    /*place-items: center;*/
+    gap: 25px;
+}
+.item{
+    border: 1px solid blanchedalmond;
+}
+/*
+@media media-type and media-features{
+selector{
+    property: value;
+    }
+}
+media-type: all, print, screen
+max-width, min-width, width,height,max-height, min-height, landscape, portrait
+Designing approaches:- Mobile first, desktop first
+*/
+
+@media (min-width: 500px) and (max-width: 800px){
+    .container{
+        grid-template-columns:repeat (2,250px);
+        grid-template-rows:repeat(3, 200px);
+    }
+}
+
+@media (max-width: 500px){
+    .container{
+        grid-template-columns: repeat(1, 250px);
+        grid-template-rows: repeat(6, 200px);
+    }
+}
+
